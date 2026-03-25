@@ -1,19 +1,16 @@
-The tender moments are always worth recalling from time to time in the days that follow — even if they were just a fleeting encounter.
+# X DM Exporter
 
+## Introduction
+
+The tender moments are always worth recalling from time to time in the days that follow — even if they were just a fleeting encounter.
 
 In the private and fantasy-filled space of X's chat box, there are too many entanglements that we cannot easily speak of, yet linger in our hearts throughout life's journey.
 
-
 So, I wrote a plugin that allows us to preserve those beautiful memories we wish to keep.
-
 
 This plugin is used to export your complete chat history with someone on X, so you can save and revisit it.
 
-
-
-
-
-Detailed Steps:
+## Installation & Usage
 
 1. Click **Releases** on the right side of this page, and download `X-DM-Exporter-main.zip`
 
